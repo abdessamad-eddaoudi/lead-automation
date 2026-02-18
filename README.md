@@ -20,5 +20,5 @@ This system automatically saves leads, classifies them as **Hot / Warm / Cold**,
 - Basic rule-based AI logic for lead classification
 
 ## Demo
-2–3 minute demo: [Add Loom or video link here]
+2–3 minute demo: https://www.loom.com/share/b8f4ab1dd8d341ad916c9ab256fefd9c
 
